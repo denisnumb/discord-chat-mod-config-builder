@@ -1,0 +1,101 @@
+{
+  "source": "discord_chat_mod-client.toml",
+  "tables": [
+    {
+      "path": [],
+      "isArray": false,
+      "comment": null,
+      "params": [
+        {
+          "key": "emojifulCompatibility",
+          "type": "boolean",
+          "default": false,
+          "comment": [
+            "# Can be set to \"true\" for correct compatibility with the Emojiful mod. Enabling this option:",
+            "# 1) Disables Discord Chat Mod's emoji suggestions to avoid conflicts with Emojiful",
+            "# 2) Disables Discord Chat Mod's rendering of custom Discord Emoji",
+            "# 3) Convert emoji sent from Discord to their names. For example, \"😃\" will be converted to \":smiley:\""
+          ]
+        },
+        {
+          "key": "maxChatHistory",
+          "type": "int",
+          "default": 500,
+          "comment": [
+            "# Maximum number of messages in the chat.",
+            "# When the number of messages exceeds this value, old messages are automatically deleted.",
+            "# By default, this value is 100 in the vanilla game.",
+            "# Default: 500",
+            "# Range: 20 ~ 2147483647"
+          ],
+          "range": {
+            "min": 20,
+            "max": 2147483647
+          }
+        },
+        {
+          "key": "maxImageCacheSize",
+          "type": "int",
+          "default": 500,
+          "comment": [
+            "# Maximum number of images in the cache.",
+            "# The image cache stores images sent by players, custom discord emojis and stickers.",
+            "# If the set limit is exceeded, the least frequently used images will be removed from the cache.",
+            "# Default: 500",
+            "# Range: 50 ~ 10000"
+          ],
+          "range": {
+            "min": 50,
+            "max": 10000
+          }
+        },
+        {
+          "key": "imageLoadTimeout",
+          "type": "int",
+          "default": 15,
+          "comment": [
+            "# Maximum time in seconds for establishing a connection and reading data when loading an image via a link.",
+            "# Default: 15",
+            "# Range: 5 ~ 300"
+          ],
+          "range": {
+            "min": 5,
+            "max": 300
+          }
+        },
+        {
+          "key": "enableAttachImageButton",
+          "type": "boolean",
+          "default": true,
+          "comment": [
+            "# When set to \"true\" it adds a button to the right corner of the chat for selecting and sending an image from your computer."
+          ]
+        },
+        {
+          "key": "enableClipboardImagePaste",
+          "type": "boolean",
+          "default": true,
+          "comment": [
+            "# When set to \"true\" it allows pasting images from the clipboard into the chat by pressing Ctrl+V."
+          ]
+        },
+        {
+          "key": "enableEmojiPickerButton",
+          "type": "boolean",
+          "default": true,
+          "comment": [
+            "# When set to \"true\" it adds a button to the right corner of the chat that opens a window for searching and inserting emojis and sending Discord stickers."
+          ]
+        },
+        {
+          "key": "enableMarkdownPreview",
+          "type": "boolean",
+          "default": true,
+          "comment": [
+            "# When set to \"true\", it displays a preview of Markdown styles while typing a message in the chat."
+          ]
+        }
+      ]
+    }
+  ]
+}
